@@ -72,6 +72,12 @@ body {
         color 0.25s ease;
 }
 
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
 
 /* =========================
    NAVIGATION
@@ -248,6 +254,26 @@ body {
     text-decoration: none;
 }
 
+.project-card a:hover {
+    text-decoration: underline;
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.project-technologies span {
+    padding: 4px 10px;
+    font-size: 13px;
+    border-radius: 999px;
+    background: var(--surface-hover);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+}
+
 
 /* =========================
    CONTACT
@@ -260,6 +286,10 @@ body {
 
     color: var(--accent);
     text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
 }
 
 
