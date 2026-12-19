@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -6,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Portafolio de Warexby. Desarrollo de software, herramientas de bajo nivel e infraestructura.">
+    <meta name="description" content="Portafolio de Warexby. Desarrollo de software con enfoque en sistemas, arquitectura, herramientas y bajo nivel.">
 
     <title>Warexby | Software Developer</title>
 
@@ -24,7 +23,8 @@
             <ul class="nav-links">
                 <li><a href="#home">Inicio</a></li>
                 <li><a href="#about">Sobre mí</a></li>
-                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#focus">Enfoque</a></li>
+                <li><a href="#skills">Conocimientos</a></li>
                 <li><a href="#contact">Contacto</a></li>
             </ul>
 
@@ -58,13 +58,14 @@
                     Hola, soy <span>Warexby</span>
                 </h1>
 
-                <p>
-                    Desarrollo software, herramientas y soluciones
-                    orientadas al backend, infraestructura y sistemas.
+                <p class="hero-description">
+                    Desarrollo software con enfoque en sistemas, arquitectura y herramientas.
+                    Me interesa entender cómo funciona la tecnología desde sus fundamentos
+                    para construir soluciones modulares, eficientes y bien pensadas.
                 </p>
 
-                <a href="#projects" class="button">
-                    Explorar proyectos
+                <a href="#focus" class="button">
+                    Conocer mi enfoque
                 </a>
 
             </div>
@@ -78,93 +79,208 @@
 
             <h2>Sobre mí</h2>
 
-            <p>
-                Desarrollador independiente interesado en la arquitectura
-                de software, programación de bajo nivel e infraestructura.
+            <p class="section-lead">
+                Soy un desarrollador independiente en formación, orientado a la programación
+                de sistemas y a la ingeniería de software.
+            </p>
 
-                Me enfoco en explorar y construir herramientas que conecten
-                software, hardware y sistemas backend, priorizando la
-                eficiencia, modularidad y control sobre los recursos.
+            <p>
+                Me interesa comprender las capas que hay debajo de las herramientas que usamos:
+                desde la gestión de memoria y el ciclo de vida de los objetos, hasta la
+                arquitectura que conecta la plataforma, la lógica y el renderizado.
+            </p>
+
+            <p>
+                Disfruto diseñar APIs, organizar componentes y crear herramientas que faciliten
+                el trabajo de desarrollo. Busco soluciones portables y bien fundamentadas,
+                cuestionando decisiones técnicas y priorizando el control sobre los recursos.
             </p>
 
         </section>
 
 
-        <!-- Projects -->
+        <!-- Focus -->
 
-       <section id="projects" class="section">
+        <section id="focus" class="section">
 
-    <h2>Proyectos</h2>
+            <h2>Áreas de enfoque</h2>
 
-    <div class="projects-container">
+            <div class="projects-container">
 
-        <article class="project-card">
+                <article class="project-card">
 
-            <h3>Low-Level Systems</h3>
+                    <h3>Sistemas y bajo nivel</h3>
 
-            <p>
-                Desarrollo de herramientas, frameworks y sistemas
-                utilizando C++ y tecnologías orientadas al desarrollo
-                de software de bajo nivel.
-            </p>
+                    <p>
+                        Desarrollo de software cercano al sistema, con atención al
+                        rendimiento, la gestión de recursos y el comportamiento interno
+                        de las aplicaciones.
+                    </p>
 
-            <div class="project-technologies">
-                <span>C++</span>
-                <span>Qt6</span>
-                <span>SDL3</span>
-                <span>OpenGL</span>
-                <span>Dear ImGui</span>
+                    <div class="project-technologies">
+                        <span>C++</span>
+                        <span>Rust</span>
+                        <span>CMake</span>
+                        <span>GCC / Clang</span>
+                        <span>Memoria</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <h3>Interfaces y gráficos</h3>
+
+                    <p>
+                        Construcción de interfaces nativas y herramientas visuales,
+                        explorando la separación entre plataforma, renderizado y lógica
+                        de la aplicación.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>Dear ImGui</span>
+                        <span>Qt6</span>
+                        <span>SDL3</span>
+                        <span>OpenGL</span>
+                        <span>Vulkan</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <h3>Herramientas para desarrollo</h3>
+
+                    <p>
+                        Diseño de utilidades y abstracciones que mejoran flujos de trabajo,
+                        automatizan tareas y simplifican la configuración de proyectos.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>APIs</span>
+                        <span>CLI</span>
+                        <span>TUI</span>
+                        <span>Automatización</span>
+                        <span>Arquitectura</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <h3>Backend e infraestructura</h3>
+
+                    <p>
+                        Exploración de servicios backend, redes y persistencia de datos,
+                        entendiendo cómo se comunican y se despliegan los sistemas.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>Go</span>
+                        <span>SQL</span>
+                        <span>Linux</span>
+                        <span>Networking</span>
+                        <span>Servicios</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <h3>Audio y señales</h3>
+
+                    <p>
+                        Interés en sistemas de audio de bajo nivel: abstracciones de
+                        dispositivos, ruteo, buffers, latencia y procesamiento de señal.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>Audio digital</span>
+                        <span>Buffers</span>
+                        <span>Ruteo</span>
+                        <span>DSP</span>
+                        <span>ASIO / PipeWire</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <h3>Plataformas y entorno</h3>
+
+                    <p>
+                        Trabajo en entornos Linux y Windows, con interés por comprender
+                        el sistema operativo, la toolchain y el hardware donde se ejecuta
+                        el software.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>Arch Linux</span>
+                        <span>Windows</span>
+                        <span>Git</span>
+                        <span>MSYS2</span>
+                        <span>PowerShell</span>
+                    </div>
+
+                </article>
+
             </div>
 
-            <a href="#contact" class="project-link">Ver más</a>
-
-        </article>
+        </section>
 
 
-        <article class="project-card">
+        <!-- Skills -->
 
-            <h3>Backend & Infrastructure</h3>
+        <section id="skills" class="section">
 
-            <p>
-                Exploración y desarrollo de herramientas para
-                infraestructura, administración de servicios y
-                sistemas backend.
-            </p>
+            <h2>Conocimientos</h2>
 
-            <div class="project-technologies">
-                <span>Go</span>
-                <span>Linux</span>
-                <span>Networking</span>
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <h3>Lenguajes</h3>
+                    <ul class="skill-list">
+                        <li>C++</li>
+                        <li>Rust</li>
+                        <li>Go</li>
+                        <li>SQL</li>
+                        <li>HTML / CSS / JavaScript</li>
+                        <li>Ensamblador x86 (nociones)</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Sistemas y gráficos</h3>
+                    <ul class="skill-list">
+                        <li>Dear ImGui</li>
+                        <li>Qt6</li>
+                        <li>SDL3</li>
+                        <li>OpenGL</li>
+                        <li>Vulkan</li>
+                        <li>CMake</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Conceptos</h3>
+                    <ul class="skill-list">
+                        <li>Arquitectura de software</li>
+                        <li>Diseño de APIs y abstracciones</li>
+                        <li>Gestión de memoria y recursos</li>
+                        <li>Compilación y enlazado</li>
+                        <li>Networking y bases de datos</li>
+                        <li>Procesamiento de audio digital</li>
+                    </ul>
+                </div>
+
             </div>
 
-            <a href="#contact" class="project-link">Ver más</a>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <h3>Developer Tools</h3>
-
-            <p>
-                Creación de herramientas orientadas a mejorar
-                los flujos de desarrollo, automatización y
-                administración de proyectos.
-            </p>
-
-            <div class="project-technologies">
-                <span>C++</span>
-                <span>CMake</span>
-                <span>Rust</span>
-            </div>
-
-            <a href="#contact" class="project-link">Ver más</a>
-
-        </article>
-
-    </div>
-
-</section>
+        </section>
 
 
         <!-- Contact -->
