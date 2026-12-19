@@ -1,314 +1,263 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Portafolio de Warexby. Desarrollo de software con enfoque en sistemas, arquitectura, herramientas y bajo nivel.">
-
-    <title>Warexby | Software Developer</title>
-
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warexby | Desarrollador de software</title>
+  <meta name="description" content="Portfolio de Warexby, desarrollador de software con enfoque en sistemas, C/C++, web y herramientas.">
+  <meta name="theme-color" content="#1e1e2e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e1e2e'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23cba6f7' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23cba6f7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-    <header>
-        <nav class="navbar" aria-label="Navegación principal">
-
-            <h2 class="logo">Warexby.</h2>
-
-            <ul class="nav-links">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Sobre mí</a></li>
-                <li><a href="#focus">Enfoque</a></li>
-                <li><a href="#skills">Conocimientos</a></li>
-                <li><a href="#contact">Contacto</a></li>
-            </ul>
-
-            <button
-                id="theme-toggle"
-                class="theme-button"
-                type="button"
-                aria-label="Cambiar a tema oscuro"
-                aria-pressed="false"
-            >
-                🌙 Dark
-            </button>
-
-        </nav>
-    </header>
-
-
-    <main>
-
-        <!-- Home -->
-
-        <section id="home" class="hero">
-
-            <div class="hero-content">
-
-                <p class="subtitle">
-                    Independent Software Developer
-                </p>
-
-                <h1>
-                    Hola, soy <span>Warexby</span>
-                </h1>
-
-                <p class="hero-description">
-                    Desarrollo software con enfoque en sistemas, arquitectura y herramientas.
-                    Me interesa entender cómo funciona la tecnología desde sus fundamentos
-                    para construir soluciones modulares, eficientes y bien pensadas.
-                </p>
-
-                <a href="#focus" class="button">
-                    Conocer mi enfoque
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- About -->
-
-        <section id="about" class="section">
-
-            <h2>Sobre mí</h2>
-
-            <p class="section-lead">
-                Soy un desarrollador independiente en formación, orientado a la programación
-                de sistemas y a la ingeniería de software.
-            </p>
-
-            <p>
-                Me interesa comprender las capas que hay debajo de las herramientas que usamos:
-                desde la gestión de memoria y el ciclo de vida de los objetos, hasta la
-                arquitectura que conecta la plataforma, la lógica y el renderizado.
-            </p>
-
-            <p>
-                Disfruto diseñar APIs, organizar componentes y crear herramientas que faciliten
-                el trabajo de desarrollo. Busco soluciones portables y bien fundamentadas,
-                cuestionando decisiones técnicas y priorizando el control sobre los recursos.
-            </p>
-
-        </section>
-
-
-        <!-- Focus -->
-
-        <section id="focus" class="section">
-
-            <h2>Áreas de enfoque</h2>
-
-            <div class="projects-container">
-
-                <article class="project-card">
-
-                    <h3>Sistemas y bajo nivel</h3>
-
-                    <p>
-                        Desarrollo de software cercano al sistema, con atención al
-                        rendimiento, la gestión de recursos y el comportamiento interno
-                        de las aplicaciones.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>C++</span>
-                        <span>Rust</span>
-                        <span>CMake</span>
-                        <span>GCC / Clang</span>
-                        <span>Memoria</span>
-                    </div>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <h3>Interfaces y gráficos</h3>
-
-                    <p>
-                        Construcción de interfaces nativas y herramientas visuales,
-                        explorando la separación entre plataforma, renderizado y lógica
-                        de la aplicación.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>Dear ImGui</span>
-                        <span>Qt6</span>
-                        <span>SDL3</span>
-                        <span>OpenGL</span>
-                        <span>Vulkan</span>
-                    </div>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <h3>Herramientas para desarrollo</h3>
-
-                    <p>
-                        Diseño de utilidades y abstracciones que mejoran flujos de trabajo,
-                        automatizan tareas y simplifican la configuración de proyectos.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>APIs</span>
-                        <span>CLI</span>
-                        <span>TUI</span>
-                        <span>Automatización</span>
-                        <span>Arquitectura</span>
-                    </div>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <h3>Backend e infraestructura</h3>
-
-                    <p>
-                        Exploración de servicios backend, redes y persistencia de datos,
-                        entendiendo cómo se comunican y se despliegan los sistemas.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>Go</span>
-                        <span>SQL</span>
-                        <span>Linux</span>
-                        <span>Networking</span>
-                        <span>Servicios</span>
-                    </div>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <h3>Audio y señales</h3>
-
-                    <p>
-                        Interés en sistemas de audio de bajo nivel: abstracciones de
-                        dispositivos, ruteo, buffers, latencia y procesamiento de señal.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>Audio digital</span>
-                        <span>Buffers</span>
-                        <span>Ruteo</span>
-                        <span>DSP</span>
-                        <span>ASIO / PipeWire</span>
-                    </div>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <h3>Plataformas y entorno</h3>
-
-                    <p>
-                        Trabajo en entornos Linux y Windows, con interés por comprender
-                        el sistema operativo, la toolchain y el hardware donde se ejecuta
-                        el software.
-                    </p>
-
-                    <div class="project-technologies">
-                        <span>Arch Linux</span>
-                        <span>Windows</span>
-                        <span>Git</span>
-                        <span>MSYS2</span>
-                        <span>PowerShell</span>
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Skills -->
-
-        <section id="skills" class="section">
-
-            <h2>Conocimientos</h2>
-
-            <div class="skills-grid">
-
-                <div class="skill-group">
-                    <h3>Lenguajes</h3>
-                    <ul class="skill-list">
-                        <li>C++</li>
-                        <li>Rust</li>
-                        <li>Go</li>
-                        <li>SQL</li>
-                        <li>HTML / CSS / JavaScript</li>
-                        <li>Ensamblador x86 (nociones)</li>
-                    </ul>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Sistemas y gráficos</h3>
-                    <ul class="skill-list">
-                        <li>Dear ImGui</li>
-                        <li>Qt6</li>
-                        <li>SDL3</li>
-                        <li>OpenGL</li>
-                        <li>Vulkan</li>
-                        <li>CMake</li>
-                    </ul>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Conceptos</h3>
-                    <ul class="skill-list">
-                        <li>Arquitectura de software</li>
-                        <li>Diseño de APIs y abstracciones</li>
-                        <li>Gestión de memoria y recursos</li>
-                        <li>Compilación y enlazado</li>
-                        <li>Networking y bases de datos</li>
-                        <li>Procesamiento de audio digital</li>
-                    </ul>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Contact -->
-
-        <section id="contact" class="section">
-
-            <h2>Contacto</h2>
-
-            <p>
-                ¿Tienes una propuesta, colaboración o proyecto?
-            </p>
-
-            <a class="contact-link" href="mailto:warexbyDev@gmail.com">
-                Contactarme
-            </a>
-
-        </section>
-
-    </main>
-
-
-    <footer class="site-footer">
-
-        <p>
-            © 2026 Warexby. Todos los derechos reservados.
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <a class="top__name" href="#inicio">Warexby</a>
+    <nav aria-label="Navegación principal">
+      <a class="link" href="#proyectos">Trabajo</a>
+      <a class="link only-wide" href="#conocimientos">Conocimientos</a>
+      <a class="link only-wide" href="#sobre-mi">Sobre mí</a>
+      <a class="link" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- Inicio -->
+    <section class="hero" id="inicio">
+      <div class="hero__name">
+        <p class="hero__fallback" aria-hidden="true">Warexby</p>
+        <canvas id="nombre" role="img" aria-label="Warexby"></canvas>
+      </div>
+
+      <div class="hero__text">
+        <p class="eyebrow" data-rise>Desarrollador de software independiente</p>
+        <h1 class="head lines">
+          <span class="line"><span data-line>Software, sistemas</span></span>
+          <span class="line"><span data-line style="--i:1">y herramientas.</span></span>
+        </h1>
+        <p class="lead" data-rise style="--i:4">Construyo sitios, backends y software cercano al sistema. Me interesa entender cómo funciona la tecnología por dentro para crear soluciones claras y eficientes.</p>
+        <p class="actions" data-rise style="--i:5">
+          <a class="button" href="mailto:warexbyDev@gmail.com">warexbyDev@gmail.com</a>
+          <a class="link link--on" href="#proyectos">Ver trabajo</a>
         </p>
+      </div>
 
-    </footer>
+      <div class="plane" data-rise style="--i:6">
+        <div class="plane__side">
+          <p id="estado" aria-live="polite">Mi nombre ocupa 8 bytes: siete letras y el cero final. Toca un anillo para cambiar un bit.</p>
+          <form id="otro-nombre" class="rename">
+            <label for="texto">Prueba con tu nombre</label>
+            <input id="texto" type="text" maxlength="7" autocomplete="off" spellcheck="false" placeholder="7 letras">
+          </form>
+          <button class="link link--on" id="restaurar" type="button" hidden>Volver a Warexby</button>
+        </div>
+        <div class="plane__bits" id="bits" role="group" aria-label="Los 64 bits del nombre, un byte por columna"></div>
+      </div>
+    </section>
 
+    <!-- Trabajo -->
+    <section class="work" id="proyectos">
+      <p class="eyebrow" data-reveal>Trabajo</p>
+      <h2 class="head lines" data-reveal><span class="line"><span data-line>Áreas en las que me muevo</span></span></h2>
+      <div class="work__grid">
+        <ul class="work__list">
+          <li class="is-on" data-p="0" data-reveal>
+            <img class="work__inline" src="assets/procesador.webp" width="1024" height="791" loading="lazy" alt="Chip de un procesador antiguo, abierto, con sus hilos de conexión">
+            <h3 class="title">Sistemas y bajo nivel</h3>
+            <p>Software cercano al sistema, con atención al rendimiento, la memoria y la arquitectura interna de cada pieza.</p>
+            <p class="work__tech">C, C++, Qt, SDL3, OpenGL, Dear ImGui</p>
+          </li>
+          <li data-p="1" data-reveal>
+            <img class="work__inline" src="assets/conexiones.webp" width="1400" height="933" loading="lazy" alt="Borde de una placa de memoria de núcleos con sus contactos soldados">
+            <h3 class="title">Backend e infraestructura</h3>
+            <p>Servicios, redes y herramientas para administrar sistemas con control sobre lo que consumen.</p>
+            <p class="work__tech">Go, Linux, redes, SQL</p>
+          </li>
+          <li data-p="2" data-reveal>
+            <img class="work__inline" src="assets/plano.webp" width="1400" height="934" loading="lazy" alt="Planos de memoria de núcleos tejidos con hilo de cobre">
+            <h3 class="title">Herramientas de desarrollo</h3>
+            <p>Utilidades y automatizaciones que simplifican flujos de trabajo, compilación y mantenimiento de proyectos.</p>
+            <p class="work__tech">C++, CMake, Rust, automatización</p>
+          </li>
+        </ul>
+        <div class="work__frame" aria-hidden="true">
+          <img class="is-on" data-p="0" src="assets/procesador.webp" width="1024" height="791" alt="">
+          <img data-p="1" src="assets/conexiones.webp" width="1400" height="933" alt="">
+          <img data-p="2" src="assets/plano.webp" width="1400" height="934" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo 1: rasterizador por software -->
+    <section class="raster" id="demos">
+      <canvas id="raster" role="img" aria-label="Plano de memoria de 64 anillos en 3D con los bits del nombre. Se gira arrastrando."></canvas>
+      <div class="raster__text">
+        <p class="eyebrow" data-reveal>Experimento</p>
+        <h2 class="head lines" data-reveal>
+          <span class="line"><span data-line>3D escrito a mano,</span></span>
+          <span class="line"><span data-line style="--i:1">sin WebGL</span></span>
+        </h2>
+        <div data-reveal>
+          <p>Cada píxel lo calcula JavaScript: proyección, descarte de caras, <span style="white-space:nowrap">z-buffer</span> y tramado. Son los 64 bits del nombre de arriba. Arrastra para girarlos.</p>
+          <div class="choices" id="modos" role="group" aria-label="Modo de dibujo">
+            <button type="button" aria-pressed="true" data-modo="solido">Sólido</button>
+            <button type="button" aria-pressed="false" data-modo="malla">Malla</button>
+            <button type="button" aria-pressed="false" data-modo="profundidad">Profundidad</button>
+          </div>
+          <p class="nums" id="medidas">64 anillos, sin GPU</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JS y C++ -->
+    <section class="twin" aria-labelledby="twin-h">
+      <div class="twin__intro">
+        <p class="eyebrow" data-reveal>Forma de pensar</p>
+        <h2 class="head lines" id="twin-h" data-reveal>
+          <span class="line"><span data-line>La misma idea</span></span>
+          <span class="line"><span data-line style="--i:1">en dos lenguajes</span></span>
+        </h2>
+        <div data-reveal>
+          <div class="choices" id="conceptos" role="group" aria-label="Concepto a comparar">
+            <button type="button" aria-pressed="true" data-c="estado">Encapsular</button>
+            <button type="button" aria-pressed="false" data-c="guarda">Comprobar</button>
+            <button type="button" aria-pressed="false" data-c="aviso">Avisar</button>
+            <button type="button" aria-pressed="false" data-c="escucha">Escuchar</button>
+          </div>
+          <p id="explicacion" aria-live="polite">El valor es privado: nadie lo cambia sin pasar por la clase.</p>
+        </div>
+      </div>
+      <div class="twin__halves">
+        <div class="twin__half">
+          <p class="twin__word" aria-hidden="true">JS</p>
+<pre tabindex="0" aria-label="Código en JavaScript"><code>class Contador extends EventTarget {
+<span data-c="estado">  #valor = 0;</span>
+
+  set valor(v) {
+<span data-c="guarda">    if (v === this.#valor) return;</span>
+    this.#valor = v;
+<span data-c="aviso">    this.dispatchEvent(new CustomEvent(
+      'cambio', { detail: v }));</span>
+  }
+}
+
+const contador = new Contador();
+<span data-c="escucha">contador.addEventListener('cambio', e => {
+  salida.textContent = e.detail;
+});</span></code></pre>
+        </div>
+        <div class="twin__half twin__half--dark">
+          <p class="twin__word" aria-hidden="true">C++</p>
+<pre tabindex="0" aria-label="Código en C++ con Qt"><code>class Contador : public QObject {
+  Q_OBJECT
+public:
+  void setValor(int v) {
+<span data-c="guarda">    if (v == m_valor) return;</span>
+    m_valor = v;
+<span data-c="aviso">    emit cambio(v);</span>
+  }
+signals:
+  void cambio(int v);
+private:
+<span data-c="estado">  int m_valor = 0;</span>
+};
+
+Contador contador;
+<span data-c="escucha">QObject::connect(&amp;contador, &amp;Contador::cambio,
+  salida, qOverload&lt;int&gt;(&amp;QLabel::setNum));</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo 2: asignador first-fit -->
+    <section class="heap" aria-labelledby="heap-h">
+      <div class="heap__intro">
+        <p class="eyebrow" data-reveal>Experimento</p>
+        <h2 class="head lines" id="heap-h" data-reveal>
+          <span class="line"><span data-line>Un malloc</span></span>
+          <span class="line"><span data-line style="--i:1">que se puede ver</span></span>
+        </h2>
+        <p data-reveal>4 KB de memoria en celdas de 16 bytes. Cada reserva ocupa el primer hueco donde entra, más una celda de cabecera. Toca un bloque para liberarlo y mira cómo se fragmenta.</p>
+      </div>
+      <canvas id="heap" role="img" aria-label="Mapa de 4 KB de memoria" data-reveal></canvas>
+      <div class="heap__foot" data-reveal>
+        <div class="choices" role="group" aria-label="Operaciones de memoria">
+          <button type="button" data-malloc="64">malloc(64)</button>
+          <button type="button" data-malloc="256">malloc(256)</button>
+          <button type="button" data-malloc="1024">malloc(1024)</button>
+          <button type="button" id="free">free() al azar</button>
+        </div>
+        <p class="nums" id="heap-estado" aria-live="polite">Memoria vacía: 4096 bytes libres.</p>
+      </div>
+    </section>
+
+    <!-- Conocimientos -->
+    <section class="skills" id="conocimientos">
+      <div class="skills__cell">
+        <p class="eyebrow" data-reveal>Conocimientos</p>
+        <h2 class="head lines" data-reveal>
+          <span class="line"><span data-line>Del navegador</span></span>
+          <span class="line line--right"><span data-line style="--i:1">al puntero</span></span>
+        </h2>
+        <div class="skills__photo"><img src="assets/nucleos.webp" width="1600" height="930" loading="lazy" alt="Anillos de ferrita cruzados por hilos de cobre en una memoria de núcleos"></div>
+        <p class="lead" data-reveal>Entender qué pasa abajo cambia cómo escribo lo de arriba: menos capas, menos sorpresas y decisiones más claras.</p>
+      </div>
+      <ul class="skills__rows">
+        <li data-reveal><h3 class="title">Web</h3><p>Interfaces claras, accesibles y ligeras. Esta página está hecha con HTML, CSS y JavaScript.</p><p>HTML, CSS, JavaScript, Canvas</p></li>
+        <li data-reveal><h3 class="title">C y C++</h3><p>Diseño orientado a objetos, recursos con dueño y estructuras que se pueden mantener.</p><p>POO, RAII, STL, CMake</p></li>
+        <li data-reveal><h3 class="title">Qt 6</h3><p>Aplicaciones de escritorio con la lógica separada de la interfaz.</p><p>Widgets, señales y slots, modelo y vista</p></li>
+        <li data-reveal><h3 class="title">Bajo nivel</h3><p>Memoria, punteros, bits y gráficos sin depender de un motor pesado.</p><p>SDL3, OpenGL, Dear ImGui</p></li>
+        <li data-reveal><h3 class="title">Backend</h3><p>Servicios, redes y servidores Linux, con atención al control y al consumo.</p><p>Go, Rust, Linux, redes, SQL</p></li>
+      </ul>
+    </section>
+
+    <!-- Sobre mí -->
+    <section class="about" id="sobre-mi">
+      <figure class="shutter" data-reveal>
+        <img src="assets/ocho-bytes.webp" width="1600" height="1200" loading="lazy" alt="Una tarjeta microSD de 8 GB apoyada sobre ocho bytes de memoria de núcleos">
+      </figure>
+      <div class="about__text">
+        <p class="eyebrow" data-reveal>Sobre mí</p>
+        <h2 class="head lines" data-reveal>
+          <span class="line"><span data-line>Me gusta saber</span></span>
+          <span class="line"><span data-line style="--i:1">qué hay debajo</span></span>
+        </h2>
+        <p class="lead" data-reveal>Desarrollo software de forma independiente. Me interesa conectar software, hardware y sistemas backend con criterio.</p>
+        <p data-reveal>Me atraen la arquitectura de software, la programación de bajo nivel y la infraestructura. Cuando escribo código busco que sea eficiente, modular y que deje claro quién controla cada recurso.</p>
+        <p data-reveal>En la foto, una tarjeta de 8 GB descansa sobre 8 bytes de memoria de núcleos. Ahí abajo entra mi nombre completo.</p>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+      <p class="eyebrow contact__eyebrow" data-reveal>Contacto</p>
+      <h2 class="contact__row" data-reveal>Hablemos.</h2>
+      <p class="contact__row contact__row--small" data-reveal>Web, backend o C++ con Qt.</p>
+      <p class="contact__row contact__row--mail" data-reveal><a href="mailto:warexbyDev@gmail.com">warexbyDev@gmail.com</a></p>
+      <div class="contact__foot" data-reveal>
+        <a class="button" href="mailto:warexbyDev@gmail.com">Escribirme</a>
+        <button class="link link--on" id="copiar" type="button">Copiar correo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__cols">
+      <p>Hecho con HTML, CSS y JavaScript.<br>Sin librerías, sin WebGL y sin paso de compilación.</p>
+      <p><a class="link" href="#proyectos">Trabajo</a><br><a class="link" href="#demos">Demos</a><br><a class="link" href="#conocimientos">Conocimientos</a><br><a class="link" href="#sobre-mi">Sobre mí</a></p>
+      <p class="foot__credits">Contacto: <a class="link" href="mailto:warexbyDev@gmail.com">warexbyDev@gmail.com</a><br><br>Fotos, recortadas:
+        <a href="https://commons.wikimedia.org/w/index.php?curid=7686182">8 bytes vs. 8Gbytes</a>, Daniel Sancho, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>;
+        <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/39772980">Magnetic-core memory, at angle</a>, Bubba73 (Jud McCranie), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>;
+        <a href="https://commons.wikimedia.org/wiki/File:Magnetic-core_memory_(detail).jpg">Magnetic-core memory (detail)</a>, Dennis van Zuijlekom, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>;
+        <a href="https://commons.wikimedia.org/wiki/File:Museo_de_Inform%C3%A1tica_Hist%C3%B3rica_(MIH)_-_UNIZAR_-_Magnetic-core_memory_close_up.jpg">Magnetic-core memory close up</a>, José Luis Briz Velasco, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>;
+        <a href="https://www.flickr.com/photos/39698489@N00/153056995">Old processor's die</a>, Ioan Sameli, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</p>
+    </div>
+    <svg class="foot__mark" viewBox="0 0 400 124" role="img" aria-label="Warexby, con el cero que cierra la cadena"><text x="0" y="96" textLength="400" lengthAdjust="spacingAndGlyphs">Warexby<tspan class="foot__nul">\0</tspan></text></svg>
+    <p class="small">© 2026 Warexby. <a class="link" href="mailto:warexbyDev@gmail.com">warexbyDev@gmail.com</a></p>
+  </footer>
 </body>
 </html>
