@@ -1,1 +1,2 @@
 # Warexby
+ps portafolio :v
